@@ -7,16 +7,16 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		289A1DC72F8E937E001AC08D /* M10ToDoList_Phipps.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = M10ToDoList_Phipps.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		289A1DC72F8E937E001AC08D /* MakendraPhippsAssign5.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MakendraPhippsAssign5.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		289A1DD92F8E937F001AC08D /* Exceptions for "M10ToDoList_Phipps" folder in "M10ToDoList_Phipps" target */ = {
+		289A1DD92F8E937F001AC08D /* Exceptions for "M10ToDoList_Phipps" folder in "MakendraPhippsAssign5" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 289A1DC62F8E937D001AC08D /* M10ToDoList_Phipps */;
+			target = 289A1DC62F8E937D001AC08D /* MakendraPhippsAssign5 */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -24,7 +24,7 @@
 		289A1DC92F8E937E001AC08D /* M10ToDoList_Phipps */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				289A1DD92F8E937F001AC08D /* Exceptions for "M10ToDoList_Phipps" folder in "M10ToDoList_Phipps" target */,
+				289A1DD92F8E937F001AC08D /* Exceptions for "M10ToDoList_Phipps" folder in "MakendraPhippsAssign5" target */,
 			);
 			path = M10ToDoList_Phipps;
 			sourceTree = "<group>";
@@ -53,7 +53,7 @@
 		289A1DC82F8E937E001AC08D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				289A1DC72F8E937E001AC08D /* M10ToDoList_Phipps.app */,
+				289A1DC72F8E937E001AC08D /* MakendraPhippsAssign5.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		289A1DC62F8E937D001AC08D /* M10ToDoList_Phipps */ = {
+		289A1DC62F8E937D001AC08D /* MakendraPhippsAssign5 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 289A1DDA2F8E937F001AC08D /* Build configuration list for PBXNativeTarget "M10ToDoList_Phipps" */;
+			buildConfigurationList = 289A1DDA2F8E937F001AC08D /* Build configuration list for PBXNativeTarget "MakendraPhippsAssign5" */;
 			buildPhases = (
 				289A1DC32F8E937D001AC08D /* Sources */,
 				289A1DC42F8E937D001AC08D /* Frameworks */,
@@ -76,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				289A1DC92F8E937E001AC08D /* M10ToDoList_Phipps */,
 			);
-			name = M10ToDoList_Phipps;
+			name = MakendraPhippsAssign5;
 			packageProductDependencies = (
 			);
 			productName = M10ToDoList_Phipps;
-			productReference = 289A1DC72F8E937E001AC08D /* M10ToDoList_Phipps.app */;
+			productReference = 289A1DC72F8E937E001AC08D /* MakendraPhippsAssign5.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 289A1DC22F8E937D001AC08D /* Build configuration list for PBXProject "M10ToDoList_Phipps" */;
+			buildConfigurationList = 289A1DC22F8E937D001AC08D /* Build configuration list for PBXProject "MakendraPhippsAssign5" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				289A1DC62F8E937D001AC08D /* M10ToDoList_Phipps */,
+				289A1DC62F8E937D001AC08D /* MakendraPhippsAssign5 */,
 			);
 		};
 /* End PBXProject section */
@@ -322,7 +322,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		289A1DC22F8E937D001AC08D /* Build configuration list for PBXProject "M10ToDoList_Phipps" */ = {
+		289A1DC22F8E937D001AC08D /* Build configuration list for PBXProject "MakendraPhippsAssign5" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				289A1DDD2F8E937F001AC08D /* Debug */,
@@ -331,7 +331,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		289A1DDA2F8E937F001AC08D /* Build configuration list for PBXNativeTarget "M10ToDoList_Phipps" */ = {
+		289A1DDA2F8E937F001AC08D /* Build configuration list for PBXNativeTarget "MakendraPhippsAssign5" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				289A1DDB2F8E937F001AC08D /* Debug */,

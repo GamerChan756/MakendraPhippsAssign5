@@ -16,16 +16,26 @@
                         <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="fEI-8j-4OX">
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="60" estimatedSectionHeaderHeight="-1" sectionFooterHeight="60" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="fEI-8j-4OX">
                                 <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
-                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <color key="backgroundColor" red="0.70171498300000001" green="1" blue="0.90873025709999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="cell" id="Oz5-lM-piT">
-                                        <rect key="frame" x="0.0" y="50" width="402" height="51"/>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="cell" textLabel="odc-iV-5vi" rowHeight="41" style="IBUITableViewCellStyleDefault" id="Oz5-lM-piT">
+                                        <rect key="frame" x="20" y="38" width="362" height="41"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Oz5-lM-piT" id="OV3-fb-dfV">
-                                            <rect key="frame" x="0.0" y="0.0" width="402" height="51"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="362" height="41"/>
                                             <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="odc-iV-5vi">
+                                                    <rect key="frame" x="16" y="0.0" width="330" height="41"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <color key="backgroundColor" red="0.84875463510000004" green="0.7091236407" blue="0.89813547039999997" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                         </tableViewCellContentView>
                                     </tableViewCell>
                                 </prototypes>
@@ -46,7 +56,7 @@
                     <navigationItem key="navigationItem" title="To Do" id="es7-FR-29k">
                         <barButtonItem key="rightBarButtonItem" systemItem="add" id="lpA-09-Zps">
                             <connections>
-                                <segue destination="OCH-Pj-XU4" kind="presentation" id="6sR-Em-BCC"/>
+                                <segue destination="OCH-Pj-XU4" kind="presentation" modalPresentationStyle="fullScreen" id="6sR-Em-BCC"/>
                             </connections>
                         </barButtonItem>
                     </navigationItem>
@@ -63,21 +73,40 @@
             <objects>
                 <viewController id="Zei-az-Pn3" customClass="AddViewController" customModule="M10ToDoList_Phipps" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="68L-Ky-1NE">
-                        <rect key="frame" x="0.0" y="0.0" width="402" height="812"/>
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="kOs-Md-z4F">
-                                <rect key="frame" x="16" y="126" width="370" height="34"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Task" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="kOs-Md-z4F">
+                                <rect key="frame" x="16" y="304" width="370" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="OFa-4o-cNI"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="35"/>
                                 <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <outlet property="delegate" destination="Zei-az-Pn3" id="fJ3-qz-Wfd"/>
+                                </connections>
                             </textField>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="UmP-k9-SNd">
+                                <rect key="frame" x="16" y="232" width="370" height="32"/>
+                                <color key="backgroundColor" red="0.70171498300000001" green="1" blue="0.90873025709999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <segments>
+                                    <segment title="Property"/>
+                                    <segment title="Delegate"/>
+                                    <segment title="Notification"/>
+                                </segments>
+                                <color key="selectedSegmentTintColor" red="1" green="0.86726001070000003" blue="0.75288941779999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </segmentedControl>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="Jl5-SM-6kW"/>
-                        <color key="backgroundColor" red="0.63023511629999995" green="0.89813547039999997" blue="0.8161628769" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <color key="backgroundColor" red="0.84875463510000004" green="0.7091236407" blue="0.89813547039999997" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                         <constraints>
-                            <constraint firstItem="Jl5-SM-6kW" firstAttribute="trailing" secondItem="kOs-Md-z4F" secondAttribute="trailing" constant="16" id="AaU-5G-Iqx"/>
-                            <constraint firstItem="kOs-Md-z4F" firstAttribute="leading" secondItem="Jl5-SM-6kW" secondAttribute="leading" constant="16" id="FW0-Pg-ffq"/>
-                            <constraint firstItem="kOs-Md-z4F" firstAttribute="top" secondItem="Jl5-SM-6kW" secondAttribute="top" constant="56" id="rds-Ty-4QL"/>
+                            <constraint firstItem="Jl5-SM-6kW" firstAttribute="trailing" secondItem="UmP-k9-SNd" secondAttribute="trailing" constant="16" id="ElG-x1-KZH"/>
+                            <constraint firstItem="UmP-k9-SNd" firstAttribute="top" secondItem="Jl5-SM-6kW" secondAttribute="top" constant="64" id="LGl-IR-P2w"/>
+                            <constraint firstItem="kOs-Md-z4F" firstAttribute="top" secondItem="UmP-k9-SNd" secondAttribute="bottom" constant="41" id="Y1i-gX-zQ2"/>
+                            <constraint firstItem="Jl5-SM-6kW" firstAttribute="trailing" secondItem="kOs-Md-z4F" secondAttribute="trailing" constant="16" id="inl-Ym-st3"/>
+                            <constraint firstItem="UmP-k9-SNd" firstAttribute="leading" secondItem="Jl5-SM-6kW" secondAttribute="leading" constant="16" id="m2K-De-b3l"/>
+                            <constraint firstItem="kOs-Md-z4F" firstAttribute="leading" secondItem="Jl5-SM-6kW" secondAttribute="leading" constant="16" id="vOj-mE-SRt"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" title="Add Tasks" id="fk7-ec-XTD">
@@ -86,7 +115,7 @@
                                 <action selector="cancelButton:" destination="Zei-az-Pn3" id="Pv2-hh-ZNC"/>
                             </connections>
                         </barButtonItem>
-                        <barButtonItem key="rightBarButtonItem" systemItem="save" id="zgS-C2-lA0">
+                        <barButtonItem key="rightBarButtonItem" enabled="NO" systemItem="save" id="zgS-C2-lA0">
                             <connections>
                                 <action selector="saveButton:" destination="Zei-az-Pn3" id="EGQ-Sm-ORj"/>
                             </connections>
@@ -94,6 +123,8 @@
                     </navigationItem>
                     <connections>
                         <outlet property="inputField" destination="kOs-Md-z4F" id="41C-L0-orz"/>
+                        <outlet property="methodSelect" destination="UmP-k9-SNd" id="cxm-2S-fO8"/>
+                        <outlet property="saveEnable" destination="zgS-C2-lA0" id="qJt-dn-fRV"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="y58-cx-SIm" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -123,8 +154,8 @@
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="OCH-Pj-XU4" sceneMemberID="viewController">
                     <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="sgx-LH-8FD">
-                        <rect key="frame" x="0.0" y="16" width="402" height="54"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="sgx-LH-8FD">
+                        <rect key="frame" x="0.0" y="62" width="402" height="106"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
